@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VortexBoost</string>
+    <string name="overlay_channel_name">VortexBoost Side Window</string>
+    <string name="overlay_channel_desc">Keeps the floating game booster side window and voice changer active over games.</string>
+    <string name="cd_booster_hero">Futuristic cybernetic gaming cockpit banner</string>
+    <string name="cd_side_handle">Open VortexBoost side window</string>
+    <string name="cd_crosshair_overlay">Tactical gaming crosshair overlay</string>
+</resources>

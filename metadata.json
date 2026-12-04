@@ -1,0 +1,6 @@
+{
+  "name": "VortexBoost",
+  "description": "Game booster with real-time voice changer, floating side window overlay, crosshair, and performance monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
